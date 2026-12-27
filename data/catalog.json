@@ -12,14 +12,25 @@
   },
   "socials": { "tiktok": "", "instagram": "", "youtube": "", "facebook": "" },
   "videos": [],
-  "reviews": [],
+  "reviews": [
+   { "stars": 5, "author": "Gloria W.", "image": "images/review-1.jpg", "text": "Ich habe reifere Haut und finde es richtig schön, wie weich und gepflegt sich meine Augenpartie inzwischen anfühlt." },
+   { "stars": 5, "author": "Valerie C.", "image": "images/review-2.jpg", "text": "Meine Haut ist ziemlich empfindlich, aber ich vertrage die Creme super. Die Haut um meine Augen fühlt sich schön weich und mit Feuchtigkeit versorgt an." },
+   { "stars": 5, "author": "Haley A.", "image": "images/review-3.jpg", "text": "Benutze es jetzt seit ungefähr drei Wochen und meine Augenpartie sieht deutlich frischer aus. Bin wirklich froh, dass ich es ausprobiert habe." },
+   { "stars": 5, "author": "Hannah N.", "image": "images/review-4.jpg", "text": "Die Anwendung ist total unkompliziert! Meine Haut fühlt sich viel gepflegter an und die Massage mit dem Roller ist richtig angenehm." },
+   { "stars": 5, "author": "Sierra P.", "image": "images/review-5.jpg", "text": "Ich habe schon so viele Augenpflegeprodukte ausprobiert, aber dieses hat tatsächlich einen festen Platz in meiner täglichen Routine bekommen." },
+   { "stars": 5, "author": "Samantha B.", "image": "images/review-6.jpg", "text": "Eigentlich habe ich das Set wegen meiner Tränensäcke bestellt, aber mittlerweile benutze ich auch den Halsroller richtig gerne." },
+   { "stars": 5, "author": "Jessie P.", "image": "images/review-7.jpg", "text": "Nach einem langen Arbeitstag am Bildschirm ist die Anwendung einfach unglaublich angenehm und entspannend." },
+   { "stars": 5, "author": "Harper S.", "image": "images/review-8.jpg", "text": "Ich benutze es jeden Abend vor dem Schlafengehen. Am nächsten Morgen sieht meine Augenpartie viel frischer aus." },
+   { "stars": 5, "author": "Kara F.", "image": "images/review-9.jpg", "text": "Meine Augen sehen nicht mehr so müde aus wie früher, besonders morgens. Bin echt zufrieden damit." }
+  ],
   "featured_video": null,
   "reviews_title": "Echte Kundinnen, echte Routinen",
   "logo": "images/logo-h.png",
   "shipping_options": [
    { "id": "standard", "label": "Gratis versicherter Versand", "eta": "7–14 Werktage", "price_cents": 0 }
   ],
-  "rating": null,
+  "rating": 4.8,
+  "reviews_count": 245,
   "theme": {
    "primary": "#4a2c34",
    "primary_dark": "#361f26",

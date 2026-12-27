@@ -90,7 +90,7 @@
   function renderReviews(list) {
     if (!list?.length) return;
     const lead = (t) => { t = String(t); const m = t.match(/^(.+?[!.?])(\s|$)/); return m ? `<b>${esc(m[1])}</b>${esc(t.slice(m[1].length))}` : esc(t); };
-    $('#rev-track').innerHTML = list.map((r) => `<article class="rev"><span class="st" aria-label="${r.stars || 5} von 5 Sternen">${'★'.repeat(r.stars || 5)}</span><p>${lead(r.text)}</p><span class="who">✓ ${r.author ? esc(r.author) + ' · ' : ''}Verifizierte Käuferin</span></article>`).join('');
+    $('#rev-track').innerHTML = list.map((r) => `<article class="rev">${r.image ? `<div class="rev-ph"><img src="${esc(r.image)}" alt="${esc(r.author || 'Kundin')} nutzt das Lumira Ritual-Set" loading="lazy"></div>` : ''}<div class="rev-tx"><div class="rev-top"><b>${r.author ? esc(r.author) : 'Verifizierte Käuferin'}</b><span class="verif">✓ Verifizierte Käuferin</span></div><span class="st" aria-label="${r.stars || 5} von 5 Sternen">${'★'.repeat(r.stars || 5)}</span><p>${lead(r.text)}</p></div></article>`).join('');
     $('#rev-dots').innerHTML = list.map(() => '<i></i>').join('');
     const tr = $('#rev-track'), cards = $$('.rev', tr);
     const idx = () => cards.reduce((best, c, i) => Math.abs(c.offsetLeft - tr.scrollLeft - (tr.clientWidth - c.clientWidth) / 2) < Math.abs(cards[best].offsetLeft - tr.scrollLeft - (tr.clientWidth - cards[best].clientWidth) / 2) ? i : best, 0);
@@ -102,13 +102,22 @@
     $('#reviews').hidden = false;
   }
 
+  /* ---------- rating badge under the title ---------- */
+  function renderRating(store) {
+    const el = $('#rating'); if (!el) return;
+    const rt = store.rating, n = store.reviews_count;
+    if (!rt) { el.hidden = true; return; }
+    const full = Math.round(rt);
+    el.innerHTML = `<span class="rt-stars">${'★'.repeat(full)}${'☆'.repeat(5 - full)}</span><span class="rt-val">${String(rt).replace('.', ',')}</span>${n ? `<span class="rt-n">${n} Bewertungen</span>` : ''}`;
+  }
+
   /* ---------- newsletter confirmation ---------- */
   if (new URLSearchParams(location.search).has('subscribed')) { $('#subscribed').hidden = false; $('.news-form').hidden = true; }
 
   fetch('data/catalog.json').then((r) => r.json()).then((cat) => {
     CAT = cat; P = cat.products.find((p) => p.featured) || cat.products[0];
     TIERS = P.bundles.tiers; sel = Math.min(P.bundles.default || 0, TIERS.length - 1);
-    renderTiers(); renderCart(); renderReviews(cat.store.reviews);
+    renderTiers(); renderCart(); renderRating(cat.store); renderReviews(cat.store.reviews);
     window.ttPixel?.track('ViewContent', { content_ids: [P.handle], content_type: 'product', value: TIERS[sel].price_cents / 100, currency: 'EUR' });
   });
 })();
