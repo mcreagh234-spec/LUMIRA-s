@@ -1,0 +1,87 @@
+{
+ "store": {
+  "name": "LUMIRA",
+  "currency": "EUR",
+  "locale": "de-DE",
+  "announcement": "Die 2-Minuten-Augen- & Hals-Routine · Gratis versicherter Versand",
+  "support_email": "support@lumira.de",
+  "shipping": {
+   "label": "Gratis versicherter Versand",
+   "flat_fee_cents": 0,
+   "free_over_cents": 0
+  },
+  "socials": { "tiktok": "", "instagram": "", "youtube": "", "facebook": "" },
+  "videos": [],
+  "reviews": [],
+  "featured_video": null,
+  "reviews_title": "Echte Kundinnen, echte Routinen",
+  "logo": "images/logo-h.png",
+  "shipping_options": [
+   { "id": "standard", "label": "Gratis versicherter Versand", "eta": "7–14 Werktage", "price_cents": 0 }
+  ],
+  "rating": null,
+  "theme": {
+   "primary": "#4a2c34",
+   "primary_dark": "#361f26",
+   "accent": "#b8904f",
+   "font": "'Jost',system-ui,sans-serif"
+  }
+ },
+ "products": [
+  {
+   "handle": "lumira-ritual-kit",
+   "featured": true,
+   "title": "Lumira™ Augen- & Hals-Ritual-Set",
+   "urgency": "WEIHNACHTSPREIS",
+   "price_cents": 4999,
+   "compare_at_cents": 9999,
+   "images": [
+    "images/lumira-marble.jpg",
+    "images/lumira-hero.jpg",
+    "images/lumira-ritual.jpg",
+    "images/lumira-cap.jpg",
+    "images/lumira-steps.jpg",
+    "images/lumira-neck.jpg",
+    "images/lumira-roller.jpg"
+   ],
+   "highlights": [],
+   "trust": ["🚚 Gratis versicherter Versand", "↩️ 30 Tage Rückgabe"],
+   "options": [],
+   "sold_out": [],
+   "rating": null,
+   "bundles": {
+    "headline": "Wähle dein Ritual",
+    "default": 0,
+    "addons": [],
+    "gifts": {},
+    "tiers": [
+     {
+      "id": "single",
+      "qty": 1,
+      "title": "1 Ritual-Set",
+      "subtitle": "Gratis versicherter Versand",
+      "badge": "BELIEBTESTE WAHL",
+      "price_cents": 4999,
+      "compare_at_cents": 9999,
+      "gifts": [],
+      "whop_plan": ""
+     },
+     {
+      "id": "duo",
+      "qty": 2,
+      "title": "Das Ritual-Duo – 2 Sets",
+      "subtitle": "Eins für dich, eins zum Verschenken",
+      "badge": "GESCHENK-TIPP",
+      "price_cents": 9998,
+      "compare_at_cents": 19998,
+      "gifts": [],
+      "whop_plan": ""
+     }
+    ]
+   },
+   "reviews": [],
+   "description_html": "<p>Rotlicht, sanfte Massage und eine pflegende Augencreme in einem cleveren Applikator, dazu eine Roller-Halscreme.</p>"
+  }
+ ],
+ "faq": []
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kasse – LUMIRA</title><meta name="description" content="Sichere Kasse">
+<meta property="og:title" content="Kasse – LUMIRA"><meta property="og:image" content="images/lumira-marble.jpg">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap"></noscript>
+<link rel="preload" href="data/catalog.json" as="fetch" crossorigin><link rel="preconnect" href="https://cdn.whop.com" crossorigin><link rel="preload" as="script" href="https://cdn.whop.com/elements/amber/elements.js"><link rel="stylesheet" href="assets/styles.css"><link rel="stylesheet" href="assets/checkout.css"><script src="assets/checkout.js" defer></script><meta name="robots" content="noindex"><script src="assets/pixel.js"></script></head>
+<body class="co-body">
+<header class="co-head"><span class="co-spacer"></span><a href="index.html" class="co-logo"><img src="images/logo-h.png" alt="LUMIRA"></a><a href="index.html" class="co-back" aria-label="Zurück zum Shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a></header>
+
+<button class="co-sum-toggle" type="button" aria-expanded="false"><span>Bestellübersicht anzeigen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></span><b class="co-total-sm"></b></button>
+
+<div class="co-wrap">
+  <main class="co-main">
+    <form id="co-form" novalidate>
+
+      <h2>Kontakt</h2>
+      <div class="f"><input id="email" name="email" type="email" autocomplete="email" placeholder=" " required><label for="email">E-Mail</label></div>
+
+      <h2>Lieferung</h2>
+      <div class="f"><select id="country" name="country" autocomplete="country"><option value="DE">Deutschland</option><option value="AT">Österreich</option><option value="CH">Schweiz</option><option value="LU">Luxemburg</option><option value="NL">Niederlande</option><option value="BE">Belgien</option></select><label for="country">Land/Region</label></div>
+      <div class="row2">
+        <div class="f"><input id="firstName" name="firstName" autocomplete="given-name" placeholder=" " required><label for="firstName">Vorname</label></div>
+        <div class="f"><input id="lastName" name="lastName" autocomplete="family-name" placeholder=" " required><label for="lastName">Nachname</label></div>
+      </div>
+      <div class="f"><input id="line1" name="line1" autocomplete="address-line1" placeholder=" " required><label for="line1">Straße und Hausnummer</label></div>
+      <div class="f"><input id="line2" name="line2" autocomplete="address-line2" placeholder=" "><label for="line2">Adresszusatz (optional)</label></div>
+      <div class="row2">
+        <div class="f"><input id="zip" name="zip" autocomplete="postal-code" placeholder=" " required inputmode="numeric"><label for="zip">Postleitzahl</label></div>
+        <div class="f"><input id="city" name="city" autocomplete="address-level2" placeholder=" " required><label for="city">Stadt</label></div>
+      </div>
+      <div class="f"><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder=" "><label for="phone">Telefon (für Lieferinfos, optional)</label></div>
+
+      <h2>Versandart</h2>
+      <div class="co-ships" role="radiogroup" aria-label="Versandart"></div>
+
+      <h2>Zahlung</h2>
+      <p class="co-sub">Alle Transaktionen sind sicher und verschlüsselt.</p>
+      <div class="co-pay">
+        <div class="co-pay-head"><span>Kreditkarte</span><span class="co-cards"><img src="images/pay/visa.svg" alt="Visa"><img src="images/pay/master.svg" alt="Mastercard"><img src="images/pay/american_express.svg" alt="Amex"></span></div>
+        <div class="co-pay-body"><div id="card-container"><p class="co-loading">Sicheres Zahlungsformular wird geladen…</p></div><div id="whop-branding"></div></div>
+      </div>
+
+      <p class="co-legal">Mit deiner Bestellung akzeptierst du unsere <a href="agb.html" target="_blank">AGB</a>. Hinweise zu deinem <a href="widerruf.html" target="_blank">Widerrufsrecht</a> und zum <a href="datenschutz.html" target="_blank">Datenschutz</a>.</p>
+      <div class="co-error" role="alert" hidden></div>
+      <button class="co-btn" id="pay-btn" type="submit" disabled>Zahlungspflichtig bestellen</button>
+      <p class="co-secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Zahlungen werden sicher über Whop abgewickelt. Wir sehen und speichern deine Kartennummer nie.</p>
+      <nav class="co-links"><a href="widerruf.html">Widerruf</a><a href="versand.html">Versand</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="impressum.html">Impressum</a></nav>
+    </form>
+  </main>
+
+  <aside class="co-side" aria-label="Bestellübersicht">
+    <div class="co-lines"></div>
+    <div class="co-totals">
+      <div><span>Zwischensumme</span><span class="co-sub-v"></span></div>
+      <div><span class="co-ship-lbl">Versand</span><span class="co-ship-v"></span></div>
+      <div class="co-grand"><span>Gesamt</span><span><small>EUR</small> <b class="co-total"></b></span></div>
+      <p class="co-vat">inkl. MwSt.</p>
+    </div>
+  </aside>
+</div>
+
+<div class="co-empty" hidden><p>Dein Warenkorb ist leer.</p><a class="co-btn" href="index.html">Weiter einkaufen</a></div>
+<div class="co-overlay" hidden><div><span class="spin"></span><p>Deine Zahlung wird verarbeitet…</p></div></div>
+</body></html>

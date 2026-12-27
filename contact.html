@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontakt – LUMIRA</title><meta name="description" content="Kontakt zu LUMIRA">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lumira.css"></head>
+<body>
+<header class="hdr"><span></span><a href="index.html" class="logo"><img src="images/logo-h.png" alt="LUMIRA" width="200" height="48"></a><a href="index.html#buy" class="ico" aria-label="Zum Shop"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></a></header>
+<main><div class="page">
+<h1>Kontakt</h1>
+<p class="muted">Fragen zu deiner Bestellung, zur Lieferung oder zur Anwendung? Schreib uns, wir antworten in der Regel innerhalb von 1 Werktag. Oder per E-Mail an <a href="mailto:support@lumira.de">support@lumira.de</a>.</p>
+<form class="cf" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/contact.html?sent=1">
+<input type="hidden" name="form-name" value="contact"><p hidden><input name="bot-field"></p>
+<input name="name" placeholder="Name" required autocomplete="name" aria-label="Name">
+<input name="email" type="email" placeholder="E-Mail" required autocomplete="email" aria-label="E-Mail">
+<input name="order" placeholder="Bestellnummer (optional)" aria-label="Bestellnummer">
+<textarea name="message" placeholder="Deine Nachricht" required aria-label="Nachricht"></textarea>
+<button class="btn btn-main" type="submit">Nachricht senden</button>
+<p class="muted" style="font-size:.8rem">Hinweise zur Verarbeitung deiner Daten findest du in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+</form>
+<p class="news-ok" id="sent" hidden>Danke! Deine Nachricht ist angekommen. Wir melden uns bald.</p>
+<script>if(new URLSearchParams(location.search).has('sent')){document.getElementById('sent').hidden=false;document.querySelector('.cf').hidden=true;}</script>
+</div></main>
+<footer class="ftr"><div class="wrap ftr-grid">
+<div><img src="images/logo-h.png" alt="LUMIRA" class="ftr-logo" width="200" height="48"><p>Dein 2-Minuten-Ritual für Augen &amp; Hals.</p></div>
+<div><h4>Shop</h4><a href="index.html#buy">Augen- &amp; Hals-Ritual-Set</a></div>
+<div><h4>Hilfe</h4><a href="contact.html">Kontakt</a><a href="index.html#faq">Häufige Fragen</a><a href="versand.html">Versand &amp; Rückgabe</a></div>
+<div><h4>Rechtliches</h4><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="widerruf.html">Widerrufsbelehrung</a></div>
+</div><p class="copy">© 2026 LUMIRA · Alle Preise inkl. MwSt.</p></footer>
+</body></html>
